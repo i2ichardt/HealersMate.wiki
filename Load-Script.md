@@ -36,3 +36,10 @@ This script allows you to change where dispellable debuff colors are shown, or h
 local profile = GetProfile("Default") -- Replace "Default" with the style you're using
 profile.ShowDebuffColorsOn = "Hidden" -- Options: "Health Bar", "Name", "Health", "Hidden"
 ```
+
+## Orientation
+Change the direction that the unit frames grow.
+```lua
+local profile = GetProfile("Default") -- Replace "Default" with the style you're using
+profile.Orientation = "Horizontal" -- Options: "Vertical", "Horizontal"
+```
